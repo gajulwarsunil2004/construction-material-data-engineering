@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Test cache
+.pytest_cache/
+
+# Application logs
+logs/*.log
+
+# Application logs
+logs/*.log
+data/processed/*.log

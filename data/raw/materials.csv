@@ -1,0 +1,13 @@
+material_id,material_name,quantity,price,supplier
+M001,Cement,100,400,ABC Suppliers
+M002,Steel,50,650,XYZ Suppliers
+M003,Sand,200,30,ABC Suppliers
+M004,Bricks,500,8,PQR Suppliers
+M005,Concrete,75,350,XYZ Suppliers
+M006,Cement,150,400,ABC Suppliers
+M007,Steel,80,650,PQR Suppliers
+M008,Sand,300,30,XYZ Suppliers
+M009,Bricks,600,8,ABC Suppliers
+M010,Concrete,120,350,PQR Suppliers
+M011,Cement,-50,400,ABC Suppliers
+M012,,100,500,XYZ Suppliers
