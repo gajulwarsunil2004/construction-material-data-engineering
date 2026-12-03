@@ -1,0 +1,12 @@
+
+services:
+  pipeline:
+    build: .
+    container_name: construction_pipeline
+    env_file:
+      - .env
+    environment:
+      DB_HOST: host.docker.internal
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
